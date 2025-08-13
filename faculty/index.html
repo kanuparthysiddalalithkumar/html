@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Dashboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #f9f9f9, #e8f4f8);
+      margin: 0;
+      padding: 0;
+      color: #2d3e50;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px 0;
+      font-size: 28px;
+      color: #2b6777;
+    }
+
+    .dashboard {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      width: 200px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .card img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      text-decoration: none;
+      color: #2b6777;
+      font-weight: bold;
+      display: block;
+      margin-top: 5px;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .card a:hover {
+      color: #52ab98;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Faculty Dashboard</h1>
+
+  <div class="dashboard">
+    <div class="card">
+      <a href="Faculty/profile.html">
+        <img src="https://www.citypng.com/public/uploads/preview/cartoon-teacher-professor-blackboard-png-701751694869792xbnt1newt7.png?v=2025061923" alt="Faculty profile">
+        Profile
+      </a>
+    </div>
+    <div class="card">
+      <a href="Faculty/post_marks.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png" alt="Post Marks">
+        Post Marks
+      </a>
+    </div>
+    <div class="card">
+      <a href="Faculty/view_course.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="View Courses">
+        View Courses
+      </a>
+    </div>
+    <div class="card">
+      <a href="Faculty/view_studentinfo.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135789.png" alt="Student Information">
+        Student Info
+      </a>
+    </div>
+    <div class="card">
+      <a href="Faculty/view_reports.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Reports">
+        Reports
+      </a>
+    </div>
+    <div class="card">
+      <a href="Faculty/view_results.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828961.png" alt="Results">
+        Results
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>

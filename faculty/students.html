@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course-wise Student List</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #f5fbff, #f8fdfb); /* very light blue to pale green */
+            color: #3b5d64; /* soft slate text */
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 28px;
+            color: #4a7080; /* muted teal heading */
+        }
+
+        .filter-section {
+            width: 90%;
+            margin: 20px auto;
+            padding: 15px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            border: 1px solid #d8f3ec; /* pale mint border */
+        }
+
+        label {
+            font-weight: bold;
+            color: #4a7080;
+            margin-right: 5px;
+        }
+
+        select {
+            padding: 6px;
+            border-radius: 5px;
+            border: 1px solid #cfeaf7; /* pale blue border */
+            outline: none;
+            background-color: #f9fdff; /* almost white blue */
+        }
+
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            border: 1px solid #d8f3ec;
+        }
+
+        thead {
+            background-color: #eaf9f4; /* very pale green header */
+            color: #3b5d64;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: center;
+            border-bottom: 1px solid #eef7f5; /* soft green divider */
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f5fbff; /* pale blue for even rows */
+        }
+
+        tbody tr:hover {
+            background-color: #f0faf7; /* pale green on hover */
+            transition: 0.2s;
+        }
+    </style>
+</head>
+<body>
+    <h1>Course-wise Student List</h1>
+
+    <div class="filter-section">
+        <label for="course">Course:</label>
+        <select id="course">
+            <option value="">Select</option>
+            <option value="cse101">CSE101 - Programming</option>
+            <option value="mth201">MTH201 - Mathematics</option>
+        </select>
+
+        <label for="section">Section:</label>
+        <select id="section">
+            <option value="">Select</option>
+            <option value="A">A</option>
+            <option value="B">B</option>
+        </select>
+
+        <label for="ay">Academic Year:</label>
+        <select id="ay">
+            <option value="">Select</option>
+            <option value="2024-25">2024-25</option>
+            <option value="2025-26">2025-26</option>
+        </select>
+
+        <label for="semester">Semester:</label>
+        <select id="semester">
+            <option value="">Select</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>StudentID</th>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Email</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>ST001</td>
+                <td>Sidda</td>
+                <td>101</td>
+                <td>sidda@example.com</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>ST002</td>
+                <td>lalith</td>
+                <td>102</td>
+                <td>lalith@example.com</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>ST003</td>
+                <td>kumar</td>
+                <td>103</td>
+                <td>kumar@example.com</td>
+                <td>Inactive</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+

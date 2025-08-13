@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Management</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(#fdfdfd, #f7faff);
+        color: #2f3e46;
+    }
+
+    h1 {
+        text-align: center;
+        margin: 20px 0;
+        color: #1d3557;
+    }
+
+    /* Form Styling */
+    .form-container {
+        max-width: 500px;
+        margin: 20px auto 40px auto;
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        border: 1px solid #e6e9f0;
+    }
+
+    .form-container h2 {
+        text-align: center;
+        margin-bottom: 15px;
+        color: #457b9d;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: #1d3557;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 8px;
+        border-radius: 6px;
+        border: 1px solid #cfd8dc;
+        outline: none;
+        font-size: 14px;
+        background-color: #f9fbfc;
+    }
+
+    input:focus, select:focus {
+        border-color: #89c2d9;
+        box-shadow: 0 0 4px rgba(137,194,217,0.5);
+    }
+
+    .btn {
+        display: block;
+        width: 100%;
+        background-color: #457b9d;
+        color: white;
+        padding: 10px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+        background-color: #35607a;
+    }
+
+    /* Table Styling */
+    .table-container {
+        max-width: 1000px;
+        margin: 0 auto 40px auto;
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        border: 1px solid #e6e9f0;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+
+    table th, table td {
+        padding: 10px;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    table th {
+        background-color: #edf6f9;
+        color: #1d3557;
+    }
+
+    table tr:nth-child(even) {
+        background-color: #f8fbfd;
+    }
+
+    .actions button {
+        background-color: #a8dadc;
+        border: none;
+        cursor: pointer;
+        margin: 0 3px;
+        padding: 5px 8px;
+        border-radius: 5px;
+        color: #1d3557;
+        font-weight: 600;
+        transition: background-color 0.3s;
+    }
+
+    .actions button:hover {
+        background-color: #89c2d9;
+    }
+</style>
+</head>
+<body>
+
+<h1>User Management</h1>
+
+<!-- Create/Edit Form -->
+<div class="form-container">
+    <h2>Create / Edit User</h2>
+    <form>
+        <div class="form-group">
+            <label for="fullName">Full Name*</label>
+            <input type="text" id="fullName" name="fullName" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="role">Role*</label>
+            <select id="role" name="role" required>
+                <option value="">Select Role</option>
+                <option value="Admin">Admin</option>
+                <option value="Faculty">Faculty</option>
+                <option value="Student">Student</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="status">Status*</label>
+            <select id="status" name="status" required>
+                <option value="">Select Status</option>
+                <option value="Active">Active</option>
+                <option value="Inactive">Inactive</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">Save</button>
+    </form>
+</div>
+
+<!-- Table -->
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>UserID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>lalith</td>
+                <td>lalith@example.com</td>
+                <td>Admin</td>
+                <td>Active</td>
+                <td class="actions">
+                    <button>View</button>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>sidda</td>
+                <td>sidda@example.com</td>
+                <td>Faculty</td>
+                <td>Inactive</td>
+                <td class="actions">
+                    <button>View</button>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>

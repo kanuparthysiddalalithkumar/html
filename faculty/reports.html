@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Reports</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #fefefe, #f4f8fb);
+            margin: 0;
+            padding: 0;
+            color: #2e3b4e;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: #2e3b4e;
+        }
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px auto;
+            flex-wrap: wrap;
+        }
+
+        .filters label {
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .filters select {
+            padding: 5px 10px;
+            border-radius: 8px;
+            border: 1px solid #cdd6e1;
+            background-color: #f9fcff;
+        }
+
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background: #ffffff;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.05);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        table th {
+            background: #a7c7e7;
+            color: #1e2a38;
+            padding: 12px;
+        }
+
+        table td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #e5ecf3;
+        }
+
+        table tr:hover {
+            background-color: #f0f6fb;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Faculty Reports (View)</h1>
+    </header>
+
+    <section class="filters">
+        <div>
+            <label for="course">Course:</label>
+            <select id="course">
+                <option value="">Select</option>
+                <option>B.Tech</option>
+                <option>M.Tech</option>
+                <option>MBA</option>
+            </select>
+        </div>
+        <div>
+            <label for="ay">AY:</label>
+            <select id="ay">
+                <option value="">Select</option>
+                <option>2024-25</option>
+                <option>2023-24</option>
+                <option>2022-23</option>
+            </select>
+        </div>
+        <div>
+            <label for="semester">Semester:</label>
+            <select id="semester">
+                <option value="">Select</option>
+                <option>1</option>
+                <option>2</option>
+            </select>
+        </div>
+        <div>
+            <label for="grade">Grade:</label>
+            <select id="grade">
+                <option value="">Select</option>
+                <option>A</option>
+                <option>B</option>
+                <option>C</option>
+                <option>D</option>
+            </select>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Distribution</th>
+                <th>A</th>
+                <th>B</th>
+                <th>C</th>
+                <th>D</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Count</td>
+                <td>29</td>
+                <td>25</td>
+                <td>18</td>
+                <td>5</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Average</th>
+                <th>Pass %</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>72%</td>
+                <td>87%</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
+

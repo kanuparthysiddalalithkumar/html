@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Report</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #fefcfb, #f5f3ff);
+      margin: 0;
+      padding: 0;
+      color: #3a3a3a;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px 0;
+      font-size: 28px;
+      font-weight: bold;
+      color: #4a3f77;
+    }
+
+    /* Summary cards */
+    .cards-container {
+      max-width: 1000px;
+      margin: 20px auto;
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 250px;
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      text-align: center;
+      border: 1px solid #eae6f8;
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #6b5ea8;
+    }
+
+    .card p {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 0;
+      color: #4a3f77;
+    }
+
+    /* Chart container */
+    .chart-container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      border: 1px solid #eae6f8;
+    }
+
+    .bar-chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 20px;
+      height: 200px;
+      padding: 20px;
+      justify-content: center;
+    }
+
+    .bar {
+      width: 40px;
+      border-radius: 5px 5px 0 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .bar:nth-child(1) {
+      background-color: #92c9b1;
+    }
+
+    .bar:nth-child(2) {
+      background-color: #f9c784;
+    }
+
+    .bar:nth-child(3) {
+      background-color: #9cb3f7;
+    }
+
+    .bar-labels {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    /* Back link */
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      text-decoration: none;
+      color: #4a3f77;
+      font-weight: bold;
+      border: 2px solid #4a3f77;
+      padding: 8px 15px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .back-link:hover {
+      background-color: #e7e3fa;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>View Report</h1>
+
+  <!-- Summary Cards -->
+  <div class="cards-container">
+    <div class="card">
+      <h2>Pass/Fail Status</h2>
+      <p>Pass</p>
+    </div>
+    <div class="card">
+      <h2>Average Score</h2>
+      <p>82%</p>
+    </div>
+    <div class="card">
+      <h2>Best Course</h2>
+      <p>CSE101</p>
+    </div>
+  </div>
+
+  <!-- Chart -->
+  <div class="chart-container">
+    <h2 style="text-align:center; margin-bottom:20px; color:#6b5ea8;">Performance Overview</h2>
+    <div class="bar-chart">
+      <div class="bar" style="height: 80%;">80%</div>
+      <div class="bar" style="height: 65%;">65%</div>
+      <div class="bar" style="height: 90%;">90%</div>
+    </div>
+    <div class="bar-labels">
+      <span>CSE101</span>
+      <span>MAT201</span>
+      <span>PHY102</span>
+    </div>
+  </div>
+
+  <a href="/student/index.html" class="back-link">⬅ Back to Dashboard</a>
+
+</body>
+</html>

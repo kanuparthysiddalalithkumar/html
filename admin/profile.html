@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f5f6fa;
+        color: #333;
+    }
+    header {
+        background: #2c3e50;
+        color: white;
+        padding: 1rem;
+        text-align: center;
+    }
+    nav {
+        background: #34495e;
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0.5rem;
+    }
+    nav a {
+        color: white;
+        padding: 0.5rem 1rem;
+        text-decoration: none;
+        margin: 0.2rem;
+        background: #3d566e;
+        border-radius: 4px;
+    }
+    nav a:hover {
+        background: #1abc9c;
+    }
+    section {
+        padding: 1rem 2rem;
+        background: white;
+        margin: 1rem;
+        border-radius: 6px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    h2 {
+        color: #2c3e50;
+        margin-top: 0;
+    }
+    .kpi-cards {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    .card {
+        background: #1abc9c;
+        color: white;
+        padding: 1rem;
+        flex: 1 1 150px;
+        border-radius: 6px;
+        text-align: center;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1rem 0;
+    }
+    table th, table td {
+        border: 1px solid #ddd;
+        padding: 0.5rem;
+        text-align: left;
+    }
+    table th {
+        background: #f1f1f1;
+    }
+    form {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+    label {
+        font-weight: bold;
+    }
+    input, select, textarea, button {
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    .form-actions {
+        grid-column: span 2;
+        display: flex;
+        gap: 1rem;
+    }
+    button {
+        cursor: pointer;
+        background: #1abc9c;
+        color: white;
+        border: none;
+    }
+    button:hover {
+        background: #16a085;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Admin Panel</h1>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#users">Users</a>
+    <a href="#courses">Courses</a>
+    <a href="#faculty-mapping">Faculty Mapping</a>
+    <a href="#student-mapping">Student Mapping</a>
+    <a href="#results">Results</a>
+    <a href="#reports">Reports</a>
+    <a href="#profile">Profile</a>
+</nav>
+
+<!-- A) Dashboard -->
+<section id="dashboard">
+    <h2>Dashboard</h2>
+    <div class="kpi-cards">
+        <div class="card">Total Users: 120</div>
+        <div class="card">Total Courses: 15</div>
+        <div class="card">Mapped Faculty: 8</div>
+        <div class="card">Mapped Students: 90</div>
+        <div class="card">Pending Results: 5</div>
+    </div>
+</section>
+
+<!-- B) Users Management -->
+<section id="users">
+    <h2>Users Management</h2>
+    <table>
+        <tr>
+            <th>UserID</th><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Actions</th>
+        </tr>
+        <tr>
+            <td>1</td><td>K.Sidda Lalith Kumar Reddy</td><td>kslalithkumar@example.com</td><td>Admin</td><td>Active</td><td>View | Edit | Delete</td>
+        </tr>
+    </table>
+    <h3>Create/Edit User</h3>
+    <form>
+        <label>Full Name*</label>
+        <input type="text">
+        <label>Email*</label>
+        <input type="email">
+        <label>Role*</label>
+        <select>
+            <option>Admin</option>
+            <option>Faculty</option>
+            <option>Student</option>
+        </select>
+        <label>Status*</label>
+        <select>
+            <option>Active</option>
+            <option>Inactive</option>
+        </select>
+        <label>Department</label>
+        <input type="text">
+        <label>Mobile</label>

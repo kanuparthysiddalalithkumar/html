@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+<style>
+    :root {
+        --primary-color: #6ec1e4;  /* soft sky blue */
+        --secondary-color: #f7b267; /* warm pastel orange */
+        --background-color: #fefefe; /* white background */
+        --card-background: #ffffff; /* card background white */
+        --text-color: #333333;       /* dark grey text */
+        --border-color: #d0e6f5;     /* light blue-grey border */
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-color);
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: var(--card-background);
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+        text-align: center;
+        color: var(--primary-color);
+    }
+
+    .profile-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        background-color: var(--card-background);
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+    }
+
+    .profile-card img {
+        border-radius: 50%;
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border: 3px solid var(--primary-color);
+        margin-bottom: 15px;
+    }
+
+    .profile-card h2 {
+        margin: 10px 0 5px;
+        color: var(--primary-color);
+    }
+
+    .profile-card p {
+        margin: 5px 0;
+        color: var(--text-color);
+    }
+
+    .details {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .details table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .details th, .details td {
+        padding: 10px;
+        text-align: left;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .details th {
+        background-color: var(--secondary-color);
+        color: white;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Profile</h1>
+    <div class="profile-card">
+        <img src="data:image/webp;base64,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" alt="Profile Picture">
+        <h2>sidda</h2>
+        <p>Computer Science Student</p>
+        <p>Email: sidda@example.com</p>
+    </div>
+
+    <div class="details">
+        <table>
+            <tr>
+                <th>Field</th>
+                <th>Information</th>
+            </tr>
+            <tr>
+                <td>Roll Number</td>
+                <td>123456</td>
+            </tr>
+            <tr>
+                <td>Department</td>
+                <td>Computer Science</td>
+            </tr>
+            <tr>
+                <td>Year</td>
+                <td>2nd Year</td>
+            </tr>
+            <tr>
+                <td>Contact</td>
+                <td>+91 9876543210</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>

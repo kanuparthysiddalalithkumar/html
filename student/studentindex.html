@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #f0f8ff, #e6f3f1); /* light sky & mint */
+      color: #2f4858;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 28px;
+      font-weight: bold;
+      color: #2a6f97;
+    }
+
+    /* Card Container */
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      width: 250px;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-top: 5px solid #7dcfb6; /* pastel green accent */
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      font-size: 20px;
+      color: #2a6f97;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #4f6d7a;
+    }
+
+    /* Links Section */
+    .links-container {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .links-container a {
+      display: inline-block;
+      margin: 10px 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      color: #2a6f97;
+      border: 2px solid #2a6f97;
+      border-radius: 25px;
+      text-decoration: none;
+      background-color: #e6f3f1; /* soft mint background */
+      transition: 0.3s;
+    }
+
+    .links-container a:hover {
+      background-color: #cdeae3;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Student Dashboard</h1>
+
+  <div class="card-container">
+    <div class="card">
+      <h3>Enrolled Courses</h3>
+      <p>Placeholder for enrolled courses</p>
+    </div>
+    <div class="card">
+      <h3>Latest Result</h3>
+      <p>Placeholder for latest result</p>
+    </div>
+    <div class="card">
+      <h3>CGPA</h3>
+      <p>Placeholder for CGPA</p>
+    </div>
+  </div>
+
+  <div class="links-container">
+    <a href="#">View Courses</a>
+    <a href="#">View Results</a>
+    <a href="#">Reports</a>
+    <a href="#">Profile</a>
+  </div>
+
+</body>
+</html>

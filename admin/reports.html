@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Mapped Course</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fdfaf6; /* soft cream */
+            color: #3a3a3a;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 20px 0;
+            color: #5e548e; /* soft purple */
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        form {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        form h2 {
+            margin-top: 0;
+            color: #5e548e;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #d1cfe2; /* soft lavender border */
+            border-radius: 6px;
+            background-color: #faf9fc;
+        }
+
+        button {
+            margin-top: 15px;
+            background-color: #9f86c0; /* soft pastel purple */
+            color: white;
+            padding: 8px 14px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #7b6ea8; /* darker hover */
+        }
+
+        .table-container {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        thead {
+            background-color: #9f86c0; /* soft purple */
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #e3dff0;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .view {
+            background-color: #7bc8a4; /* mint green */
+            color: white;
+            padding: 4px 8px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .edit {
+            background-color: #f7b267; /* soft orange */
+            color: white;
+            padding: 4px 8px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .delete {
+            background-color: #e07a5f; /* warm soft red */
+            color: white;
+            padding: 4px 8px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .view:hover {
+            background-color: #63b28d;
+        }
+
+        .edit:hover {
+            background-color: #e39c4d;
+        }
+
+        .delete:hover {
+            background-color: #c45f4a;
+        }
+    </style>
+</head>
+<body>
+    <h1>Faculty Mapped Course</h1>
+    <div class="container">
+        <form>
+            <h2>Map Faculty to Course</h2>
+            <label>Faculty*</label>
+            <input type="text" placeholder="Enter Faculty Name" required>
+
+            <label>Course*</label>
+            <input type="text" placeholder="Enter Course Name" required>
+
+            <label>Academic Year*</label>
+            <input type="text" placeholder="e.g., 2024-2025" required>
+
+            <label>Semester*</label>
+            <select required>
+                <option value="">Select Semester</option>
+                <option>1</option>
+                <option>2</option>
+            </select>
+
+            <label>Status</label>
+            <select>
+                <option>Active</option>
+                <option>Inactive</option>
+            </select>
+
+            <button type="submit">Save Mapping</button>
+        </form>
+
+        <div class="table-container">
+            <h2>Faculty Mapped List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>MappingID</th>
+                        <th>Faculty</th>
+                        <th>Course</th>
+                        <th>AY</th>
+                        <th>Semester</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Dr.K.Sidda Lalith Kumar</td>
+                        <td>Computer Networks</td>
+                        <td>2024-2025</td>
+                        <td>1</td>
+                        <td>Active</td>
+                        <td>
+                            <button class="view">View</button>
+                            <button class="edit">Edit</button>
+                            <button class="delete">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Prof. Sidda</td>
+                        <td>Database Systems</td>
+                        <td>2024-2025</td>
+                        <td>2</td>
+                        <td>Active</td>
+                        <td>
+                            <button class="view">View</button>
+                            <button class="edit">Edit</button>
+                            <button class="delete">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

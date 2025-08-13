@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Mapped Course</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #fefcfb, #f8f9fa);
+      color: #34495e; /* Soft dark blue-gray */
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50; /* Deep muted navy */
+      margin-top: 20px;
+      font-size: 28px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* Form Styling */
+    form {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+      border: 1px solid #f0e6dc;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin: 10px 0 5px;
+      color: #2c3e50;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #dcdcdc;
+      border-radius: 6px;
+      background-color: #fafafa;
+    }
+
+    button {
+      background-color: #6c5ce7; /* Soft lavender purple */
+      color: #fff;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #5a4ac7;
+    }
+
+    /* Table Styling */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #74b9ff; /* Soft sky blue */
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9faff; /* Very light pastel blue */
+    }
+
+    tr:hover {
+      background-color: #eef6ff;
+    }
+
+    /* Action Buttons */
+    .action-btn {
+      padding: 5px 10px;
+      border: none;
+      border-radius: 4px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .view { background-color: #00b894; }   /* Mint green */
+    .edit { background-color: #6c5ce7; }   /* Lavender purple */
+    .delete { background-color: #ff7675; } /* Soft coral red */
+
+    .view:hover { background-color: #009874; }
+    .edit:hover { background-color: #5a4ac7; }
+    .delete:hover { background-color: #e65c5c; }
+  </style>
+</head>
+<body>
+
+  <h1>Faculty Mapped Course</h1>
+  <div class="container">
+
+    <!-- Form -->
+    <form>
+      <label for="faculty">Faculty*</label>
+      <input type="text" id="faculty" name="faculty" required>
+
+      <label for="course">Course*</label>
+      <input type="text" id="course" name="course" required>
+
+      <label for="ay">Academic Year*</label>
+      <input type="text" id="ay" name="ay" placeholder="e.g. 2024-2025" required>
+
+      <label for="semester">Semester*</label>
+      <select id="semester" name="semester" required>
+        <option value="">Select Semester</option>
+        <option>1</option>
+        <option>2</option>
+      </select>
+
+      <label for="status">Status</label>
+      <select id="status" name="status">
+        <option>Active</option>
+        <option>Inactive</option>
+      </select>
+
+      <button type="submit">Save Mapping</button>
+    </form>
+
+    <!-- Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>MappingID</th>
+          <th>Faculty</th>
+          <th>Course</th>
+          <th>AY</th>
+          <th>Semester</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>K.Sidda Lalith Kumar</td>
+          <td>CS101</td>
+          <td>2024-2025</td>
+          <td>1</td>
+          <td>Active</td>
+          <td>
+            <button class="action-btn view">View</button>
+            <button class="action-btn edit">Edit</button>
+            <button class="action-btn delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+</body>
+</html>
